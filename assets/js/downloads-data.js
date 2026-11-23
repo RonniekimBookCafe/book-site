@@ -17,7 +17,7 @@
  *   5. Bump ?v= on downloads-data.js in index.html and ko|en/downloads/index.html.
  */
 window.downloadsData = {
-  updated: "2026-11-09",
+  updated: "2026-11-23",
 
   groups: [
     {
@@ -117,25 +117,27 @@ window.downloadsData = {
       capability: "WALK",
       color: "#F08300",
       book: "book-008",
-      cover: "assets/images/books/book-008/cover-thumb-{lang}.webp?v=1.18",
+      cover: "assets/images/books/book-008/cover-thumb-{lang}.webp?v=1.28",
       status: "available",
-      version: "v3.5.0",
-      ko: { name: "피지컬 AI로 배우는 RoboCo 구조와 보행 제어", robot: "12관절 4족 로봇 · 실습 모델 7종" },
-      en: { name: "Learning Physical AI with RoboCo: Robot Structure and Gait Control", robot: "Twelve-joint quadruped · 7 practice models" },
+      version: "v3.5.5",
+      ko: { name: "피지컬 AI로 배우는 4족 로봇 구조와 보행 제어", robot: "12관절 4족 로봇 · 실습 모델 7종" },
+      en: { name: "Learning Quadruped Robot Structure and Gait Control through Physical AI", robot: "Twelve-joint quadruped · 7 practice models" },
       files: {
         robot: {
-          workshop: "",
-          note: { ko: "Steam Workshop 7종 · 주소 등록 예정", en: "7 models on Steam Workshop · links coming" }
+          href: "ko/books/book-008/downloads/Robots_v3.5.5.zip",
+          bytes: 506846,
+          sha256: "59efdf1e1428aa50b6f1249759d9923ffad25c28ba4a887f3c67b4dc4d18606a",
+          note: { ko: "실습 모델 7종 · .robo/.robometa/.png 총 21개", en: "7 models · 21 .robo/.robometa/.png files" }
         },
         ko: {
-          href: "ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_kr.zip",
-          bytes: 400046,
-          sha256: "f8f09122a7b9df516400ce6bec4601ce7e232bf6e7e3a65eb6f270dc64322b24"
+          href: "ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_kr.zip",
+          bytes: 146990,
+          sha256: "6e6096e9e34847d7e32aa801ee840857ce1a7f19cd1ddd6c1362fd0b0f9b70c4"
         },
         en: {
-          href: "en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_en.zip",
-          bytes: 118752,
-          sha256: "06954534149eb9df1d4578b5a9b3fe6aa14015192f501b5d6e9bd77e593e5e9f"
+          href: "en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_en.zip",
+          bytes: 112557,
+          sha256: "8eaeab4c16b57125466a9edb8d16ebe730313ab7213024bfdedad49b5fb9253c"
         }
       },
       page: { ko: "ko/books/book-008/", en: "en/books/book-008/" },

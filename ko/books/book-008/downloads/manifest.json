@@ -1,38 +1,139 @@
 {
   "book": "QUAD-01",
   "site_id": "book-008",
-  "title": "피지컬 AI로 배우는 RoboCo 구조와 보행 제어",
-  "title_en": "Learning Physical AI with RoboCo: Robot Structure and Gait Control",
+  "site_version": "1.28.1",
+  "title": "피지컬 AI로 배우는 4족 로봇 구조와 보행 제어",
+  "title_en": "Learning Quadruped Robot Structure and Gait Control through Physical AI",
+  "source_pdf": "QUAD_01_work_b5_v9.0.6.pdf",
+  "source_pdf_pages": 308,
+  "source_pdf_publication_date": "2026-11-21",
   "package": {
     "name": "Book_Q01_Robot",
-    "release": "v3.5.0",
-    "date": "2026-11-08",
-    "python_code_base": "v3.4.9",
-    "roboco_api": "0.3.1",
+    "release": "v3.5.5",
+    "roboco_api_reference": "0.3.1",
     "editions": {
-      "ko": "/ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_kr.zip",
-      "en": "/en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_en.zip"
+      "ko": "/ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_kr.zip",
+      "en": "/en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_en.zip"
     },
-    "robot_models": "Steam Workshop (7 models; links listed on the downloads page)",
-    "note": "The two editions share program logic; comments, docstrings, and docs differ."
+    "robot_models": {
+      "release": "v3.5.5",
+      "download_path": "/ko/books/book-008/downloads/Robots_v3.5.5.zip",
+      "count": 7,
+      "model_names": [
+        "Book-QUAD-01-WALK",
+        "Book-QUAD-01-ACTION",
+        "Book-QUAD-01-LEG1",
+        "Book-QUAD-01-LEG2",
+        "Book-QUAD-01-LEG3",
+        "Book-QUAD-01-ROLL_PITCH_YAW",
+        "Book-QUAD-01-BALANCE"
+      ],
+      "files_per_model": [
+        ".robo",
+        ".robometa",
+        ".png"
+      ],
+      "files_total": 21,
+      "individual_download_path_prefix": "/ko/books/book-008/downloads/robots/"
+    },
+    "archive_contents": "8 start .py files, 47 Q01_Lib Python files, README.md and RIGHTS_AND_USAGE.md (55 Python files total)"
   },
   "verified": {
     "zip_crc": "PASS",
-    "python_compile": "PASS",
-    "payload_sha256": "PASS",
+    "python_ast_parse": "PASS",
+    "sha256": "PASS",
     "roboco_live_mode": "NOT_TESTED",
-    "game_build": "RECORD_AFTER_TEST"
+    "game_build": "NOT_PROVIDED",
+    "robot_models_zip_crc": "PASS",
+    "robot_models_count_and_file_triples": "PASS",
+    "robot_model_game_load": "NOT_TESTED"
   },
   "files": [
     {
-      "path": "/ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_kr.zip",
-      "bytes": 400046,
-      "sha256": "f8f09122a7b9df516400ce6bec4601ce7e232bf6e7e3a65eb6f270dc64322b24"
+      "path": "/ko/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_kr.zip",
+      "bytes": 146990,
+      "sha256": "6e6096e9e34847d7e32aa801ee840857ce1a7f19cd1ddd6c1362fd0b0f9b70c4"
     },
     {
-      "path": "/en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.0_en.zip",
-      "bytes": 118752,
-      "sha256": "06954534149eb9df1d4578b5a9b3fe6aa14015192f501b5d6e9bd77e593e5e9f"
+      "path": "/en/books/book-008/downloads/Book_Q01_Robot_release_v3.5.5_en.zip",
+      "bytes": 112557,
+      "sha256": "8eaeab4c16b57125466a9edb8d16ebe730313ab7213024bfdedad49b5fb9253c"
+    },
+    {
+      "path": "/ko/books/book-008/downloads/Robots_v3.5.5.zip",
+      "bytes": 506846,
+      "sha256": "59efdf1e1428aa50b6f1249759d9923ffad25c28ba4a887f3c67b4dc4d18606a",
+      "contents": "Seven QUAD-01 models; each with .robo, .robometa, .png"
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-WALK.zip",
+      "bytes": 80000,
+      "sha256": "4f9860ecd872c27364f8befc425c98f6ee352409df8a8dae840990e6685b4e42",
+      "contents": [
+        "Book-QUAD-01-WALK/Book-QUAD-01-WALK.robo",
+        "Book-QUAD-01-WALK/Book-QUAD-01-WALK.robometa",
+        "Book-QUAD-01-WALK/Book-QUAD-01-WALK.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-ACTION.zip",
+      "bytes": 80092,
+      "sha256": "5b426926980584a553823710d881bfdaf9b7195e0d8de08dfb2481363d5ab82b",
+      "contents": [
+        "Book-QUAD-01-ACTION/Book-QUAD-01-ACTION.robo",
+        "Book-QUAD-01-ACTION/Book-QUAD-01-ACTION.robometa",
+        "Book-QUAD-01-ACTION/Book-QUAD-01-ACTION.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-LEG1.zip",
+      "bytes": 68793,
+      "sha256": "e0429597276b2a354b4489bb723e3f99a784abbbab76a3f17790006eadf33313",
+      "contents": [
+        "Book-QUAD-01-LEG1/Book-QUAD-01-LEG1.robo",
+        "Book-QUAD-01-LEG1/Book-QUAD-01-LEG1.robometa",
+        "Book-QUAD-01-LEG1/Book-QUAD-01-LEG1.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-LEG2.zip",
+      "bytes": 68675,
+      "sha256": "39689d59a2c34a153daa72e63361a67130d5faf1a7d1049d47ac6967ba28c0b2",
+      "contents": [
+        "Book-QUAD-01-LEG2/Book-QUAD-01-LEG2.robo",
+        "Book-QUAD-01-LEG2/Book-QUAD-01-LEG2.robometa",
+        "Book-QUAD-01-LEG2/Book-QUAD-01-LEG2.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-LEG3.zip",
+      "bytes": 68695,
+      "sha256": "9c1f13dbe4187c6179c4f96257b60b1503b84fd40121a9748f4ff721fdd4ce4f",
+      "contents": [
+        "Book-QUAD-01-LEG3/Book-QUAD-01-LEG3.robo",
+        "Book-QUAD-01-LEG3/Book-QUAD-01-LEG3.robometa",
+        "Book-QUAD-01-LEG3/Book-QUAD-01-LEG3.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-ROLL_PITCH_YAW.zip",
+      "bytes": 62064,
+      "sha256": "d3c6e7556b8b114d904202bbbed10419c682c5fd1119b92d9620c60d94a04d24",
+      "contents": [
+        "Book-QUAD-01-ROLL_PITCH_YAW/Book-QUAD-01-ROLL_PITCH_YAW.robo",
+        "Book-QUAD-01-ROLL_PITCH_YAW/Book-QUAD-01-ROLL_PITCH_YAW.robometa",
+        "Book-QUAD-01-ROLL_PITCH_YAW/Book-QUAD-01-ROLL_PITCH_YAW.png"
+      ]
+    },
+    {
+      "path": "/ko/books/book-008/downloads/robots/Book-QUAD-01-BALANCE.zip",
+      "bytes": 79469,
+      "sha256": "3b7a1817f4107ecb704401fccbab122145fa3f9468eeb74f173d013930caae69",
+      "contents": [
+        "Book-QUAD-01-BALANCE/Book-QUAD-01-BALANCE.robo",
+        "Book-QUAD-01-BALANCE/Book-QUAD-01-BALANCE.robometa",
+        "Book-QUAD-01-BALANCE/Book-QUAD-01-BALANCE.png"
+      ]
     }
   ]
 }

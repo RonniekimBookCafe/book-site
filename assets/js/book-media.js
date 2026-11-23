@@ -107,10 +107,18 @@
       var h = document.createElement("h3");
       h.textContent = pick(v.title);
       body.appendChild(h);
+      body.appendChild(watchLink(v.youtube));
       if (v.note) {
         var p = document.createElement("p");
         p.textContent = pick(v.note);
         body.appendChild(p);
+      }
+      if (v.id && /^[A-Za-z0-9_-]+$/.test(v.id)) {
+        var direct = document.createElement("a");
+        direct.className = "rk-book-link";
+        direct.href = "../v/" + v.id + "/";
+        direct.textContent = (lang === "ko" ? "영상 전용 주소 · " : "Permanent video link · ") + v.id;
+        body.appendChild(direct);
       }
       if (v.chapter) {
         var a = document.createElement("a");

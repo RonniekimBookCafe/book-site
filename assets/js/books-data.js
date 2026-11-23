@@ -197,7 +197,7 @@ window.booksData = [
     id: "book-008",
     category: "robotics",
     formats: ["paper", "ebook"],
-    publishedAt: "2026-11-08",
+    publishedAt: "2026-11-21",
     featured: 0,
     series: "roboco",
     seriesCode: "QUAD-01",
@@ -205,29 +205,29 @@ window.booksData = [
     spotlight: {
       color: "#ff8a34",
       ko: { capability: "WALK", lead: "W 키 하나가 열두 관절의 한 걸음이 되기까지" },
-      en: { capability: "WALK", title: "Learning Physical AI with RoboCo: Robot Structure and Gait Control", lead: "From one W key press to a twelve-joint step" }
+      en: { capability: "WALK", title: "Learning Quadruped Robot Structure and Gait Control through Physical AI", lead: "From one W key press to a twelve-joint step" }
     },
 
     ko: {
-      title: "피지컬 AI로 배우는 RoboCo 구조와 보행 제어",
+      title: "피지컬 AI로 배우는 4족 로봇 구조와 보행 제어",
       description: "W 키 하나가 열두 관절의 한 걸음이 되기까지. 4족 로봇을 먼저 걷게 하고 관절·IK·자세·걸음을 한 층씩 바꿔 보는 피지컬 AI 보행 실습서입니다.",
-      cover: "./assets/images/books/book-008/cover-thumb-ko.webp?v=1.18",
-      coverLarge: "./assets/images/books/book-008/cover-large-ko.webp?v=1.18",
+      cover: "./assets/images/books/book-008/cover-thumb-ko.webp?v=1.28",
+      coverLarge: "./assets/images/books/book-008/cover-large-ko.webp?v=1.28",
       link: "./ko/books/book-008/",
       button: "책 보기",
       badge: "신간",
-      alt: "피지컬 AI로 배우는 RoboCo 구조와 보행 제어 책 표지"
+      alt: "피지컬 AI로 배우는 4족 로봇 구조와 보행 제어 책 표지"
     },
 
     en: {
       title: "Physical AI with RoboCo · QUAD-01",
       description: "From one W key press to a twelve-joint step: walk a quadruped in RoboCo, then change joints, foot targets, IK, posture, and gait one layer at a time. Korean edition.",
-      cover: "./assets/images/books/book-008/cover-thumb-en.webp?v=1.18",
-      coverLarge: "./assets/images/books/book-008/cover-large-en.webp?v=1.18",
+      cover: "./assets/images/books/book-008/cover-thumb-en.webp?v=1.28",
+      coverLarge: "./assets/images/books/book-008/cover-large-en.webp?v=1.28",
       link: "./en/books/book-008/",
       button: "View Book",
       badge: "New",
-      alt: "Cover of the Korean edition of Learning Physical AI with RoboCo: Robot Structure and Gait Control, with its text shown in English"
+      alt: "Actual Korean-language B5 cover of QUAD-01, featuring a yellow-and-black quadruped"
     }
   },
   {

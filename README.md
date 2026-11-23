@@ -1,3 +1,13 @@
+
+## 2026-11-23 · BOOK-008 v1.28.1 robot-model correction
+
+- Source baseline: `book-site-main_book-008_v1.28.zip` (all prior site features retained).
+- Source robot archive: new upload `Robots_v3.5.5(2).zip`, SHA-256 `59efdf1e1428aa50b6f1249759d9923ffad25c28ba4a887f3c67b4dc4d18606a`.
+- Published unchanged original archive at `ko/books/book-008/downloads/Robots_v3.5.5.zip`.
+- Seven additional per-model ZIPs under `ko/books/book-008/downloads/robots/` keep each model's `.robo`, `.robometa`, and `.png` files together.
+- Korean and English download pages, FAQ, course, store page, and book-008 model cards updated. Global resources data now lists the robot ZIP as available. Manifest and SHA256SUMS updated.
+- The website does not claim Steam Workshop links, nor does static archive validation imply that models were run in RoboCo.
+
 # book-site
 Official book hub for published books, sample chapters, table of contents, FAQs, and purchase links.
 
@@ -91,6 +101,17 @@ Book QR video IDs keep the `C01-CC-NN` form (same ID as the figure they extend) 
 
 When a video goes public: set its ID in `assets/js/media/book-005.js` (live immediately). If you regenerate the
 site, also set it in `series_data.YOUTUBE` so the player is rendered statically and the `noindex` tag is dropped.
+
+## v1.28 release — QUAD-01 official print alignment (2026-11-23)
+
+- Print source: `QUAD_01_work_b5_v9.0.6.pdf`, 308 PDF pages, imprint date 2026-11-21. Official Korean book name is `피지컬 AI로 배우는 4족 로봇 구조와 보행 제어`.
+- Original B5-format approved front cover replaces all six book-008 cover and OG assets (ko/en), preserving artwork and aspect ratio within the existing other-book image dimensions (420×622, 1000×1480, 1200×630) with white padding rather than cropping the B5 cover.
+- Book-008 reference code downloads upgraded to exact supplied `v3.5.5` Korean/English ZIPs; each contains 55 Python files in total, eight start files, 47 Q01_Lib files, README.md and RIGHTS_AND_USAGE.md. Source hashes, sizes, and manifest regenerated; game-runtime compatibility remains untested.
+- Contents and web copy updated to the finalized **Appendices A–G** (model reference, six-volume roadmap, QUAD-01 12 sessions, CORE-01 8, combined 20, six-book 36, instructor records). The old A–F reference-material appendix summary was incorrect.
+- Added 16 uniquely supplied chapter video URLs (plus seven existing full-run video URLs), with standalone permanent `/v/Q01-XX-YY/` pages in both languages and 16 new sitemap entries per language. Two other chapter video links Q01-17-06 and Q01-18-06 have no URLs and are marked pending; Q01-25-00 full-run remains pending. Do not invent links.
+- v1.28.1 correction: the newly supplied `Robots_v3.5.5.zip` contains **seven QUAD-01 robot models** (`WALK`, `ACTION`, `LEG1`, `LEG2`, `LEG3`, `ROLL_PITCH_YAW`, `BALANCE`; 21 files) and is published for direct download with seven model-specific ZIPs. The earlier v1.28 archive had CORE-series models and is superseded by the newly uploaded QUAD-01 archive. No Steam Workshop URLs were supplied or invented.
+- Old web infographics Q01-WEB-03 and Q01-WEB-04 are retired from display where their embedded copy conflicts with the final appendix/version facts; original files remain in assets for history.
+- All unrelated book HTML and images are preserved except cross-links to the book-008 cover/title and the optional generic video renderer watch link.
 
 ## Changelog
 
@@ -195,7 +216,7 @@ site, also set it in `series_data.YOUTUBE` so the player is rendered statically 
   - Q01-25-00 (final mission): same layout with the mission keys and sequence; video pending, still `noindex`.
   - Related-chapter lists synced to the upload text: WALK CH01·03·04·16·19~25, LEG3 CH07·09·13·14·19·21,
     BALANCE CH17·20·24 (also on the book page cards and the downloads table).
-  - The site uses the published title 『피지컬 AI로 배우는 RoboCo 구조와 보행 제어』; the upload text still says
+  - The site uses the published title 『피지컬 AI로 배우는 4족 로봇 구조와 보행 제어』; the upload text still says
     "4족 로봇 구조와 보행 제어" and "Roonie Kim Books".
 
 - **v1.18 (2026-11-08)** — Approved covers on every RoboCo book and every page that shows them.
@@ -213,7 +234,7 @@ site, also set it in `series_data.YOUTUBE` so the player is rendered statically 
     built from the cover). Every page that showed a placeholder now shows the cover: "표지 준비 중" alt text and
     "가제" badges removed, header subtitles and a 부제 row taken from each cover.
   - Titles synced to the covers site-wide: CORE-02 『피지컬 AI로 배우는 RoboCo 센서와 로봇 제어』, QUAD-03
-    『피지컬 AI로 배우는 4족 로봇의 로봇팔과 작업 자동화』, QUAD-01 『피지컬 AI로 배우는 RoboCo 구조와 보행 제어』
+    『피지컬 AI로 배우는 4족 로봇의 로봇팔과 작업 자동화』, QUAD-01 『피지컬 AI로 배우는 4족 로봇 구조와 보행 제어』
     (also on CORE-01 and the other upcoming books' pages and course plans).
   - QUAD-01 shown as published on every page: series tables, track cards, and book chips (book-005…010, ko/en);
     QUAD-02/03 pages gain a "QUAD 트랙 첫 권 · 신간" card linking to QUAD-01; English CORE-01 pages now link to
@@ -227,7 +248,7 @@ site, also set it in `series_data.YOUTUBE` so the player is rendered statically 
     figure sources if needed.
 
 - **v1.16 (2026-11-08)** — QUAD-01 (book-008) published, Korean and English pages.
-  - Book: 『피지컬 AI로 배우는 RoboCo 구조와 보행 제어』 / *Learning Physical AI with RoboCo: Robot Structure and Gait Control*
+  - Book: 『피지컬 AI로 배우는 4족 로봇 구조와 보행 제어』 / *Learning Quadruped Robot Structure and Gait Control through Physical AI*
     (title matches the approved cover and the v3.5.0 code package). Real cover applied (`cover-large/thumb-ko`, OG);
     English cover/OG compose the same art with English text and a "Korean edition" label.
   - Pages (ko/en): index, toc, sample, course, faq, buy, downloads/, learn/, `v/Q01-01-00`, `Q01-02-00`, `Q01-06-00`,
