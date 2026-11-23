@@ -156,8 +156,8 @@ window.booksData = [
       title: "Physical AI with RoboCo · CORE-02",
       description: "CORE-02 · SENSE / REACT: a four-wheel robot that finds an object, stops, and picks it up. Coming soon (Korean page).",
       cover: "./assets/images/books/book-006/cover-thumb-ko.webp?v=1.18",
-      link: "./ko/books/book-006/",
-      button: "Preview (Korean)",
+      link: "./en/books/book-006/",
+      button: "Preview",
       badge: "Coming soon",
       alt: "Placeholder cover for Physical AI with RoboCo · CORE-02 (Korean)"
     }
@@ -187,8 +187,8 @@ window.booksData = [
       title: "Physical AI with RoboCo · CORE-03",
       description: "CORE-03 · MANIPULATE: a four-wheel mobile robot arm that drives to the work spot and picks and places. Coming soon (Korean page).",
       cover: "./assets/images/books/book-007/cover-thumb-ko.webp?v=1.18",
-      link: "./ko/books/book-007/",
-      button: "Preview (Korean)",
+      link: "./en/books/book-007/",
+      button: "Preview",
       badge: "Coming soon",
       alt: "Placeholder cover for Physical AI with RoboCo · CORE-03 (Korean)"
     }
@@ -222,12 +222,12 @@ window.booksData = [
     en: {
       title: "Physical AI with RoboCo · QUAD-01",
       description: "From one W key press to a twelve-joint step: walk a quadruped in RoboCo, then change joints, foot targets, IK, posture, and gait one layer at a time. Korean edition.",
-      cover: "./assets/images/books/book-008/cover-thumb-en.webp?v=1.28",
-      coverLarge: "./assets/images/books/book-008/cover-large-en.webp?v=1.28",
+      cover: "./assets/images/books/book-008/cover-web-en.svg?v=1.28",
+      coverLarge: "./assets/images/books/book-008/cover-web-en.svg?v=1.28",
       link: "./en/books/book-008/",
       button: "View Book",
       badge: "New",
-      alt: "Actual Korean-language B5 cover of QUAD-01, featuring a yellow-and-black quadruped"
+      alt: "English-language website preview for the QUAD-01 B5 Korean edition, featuring a yellow-and-black quadruped"
     }
   },
   {
@@ -255,8 +255,8 @@ window.booksData = [
       title: "Physical AI with RoboCo · QUAD-02",
       description: "QUAD-02 · DECIDE: on a RoboCo obstacle course, compare how a quadruped behaves under rules and under reinforcement learning. Coming soon (Korean page).",
       cover: "./assets/images/books/book-009/cover-thumb-ko.webp?v=1.18",
-      link: "./ko/books/book-009/",
-      button: "Preview (Korean)",
+      link: "./en/books/book-009/",
+      button: "Preview",
       badge: "Coming soon",
       alt: "Placeholder cover for Physical AI with RoboCo · QUAD-02 (Korean)"
     }
@@ -286,8 +286,8 @@ window.booksData = [
       title: "Physical AI with RoboCo · QUAD-03",
       description: "QUAD-03 · WORK: a quadruped with a robot arm that walks over, takes a working pose, and picks and places objects. Coming soon (Korean page).",
       cover: "./assets/images/books/book-010/cover-thumb-ko.webp?v=1.18",
-      link: "./ko/books/book-010/",
-      button: "Preview (Korean)",
+      link: "./en/books/book-010/",
+      button: "Preview",
       badge: "Coming soon",
       alt: "Placeholder cover for Physical AI with RoboCo · QUAD-03 (Korean)"
     }

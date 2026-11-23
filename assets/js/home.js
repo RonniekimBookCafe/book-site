@@ -368,7 +368,8 @@
 
   function setLanguage(next) {
     lang = TEXT[next] ? next : "ko";
-    try { localStorage.setItem("siteLanguage", lang); } catch (e) { /* storage unavailable */ }
+    if (window.RKLanguage) RKLanguage.remember(lang);
+    else try { localStorage.setItem("siteLanguage", lang); } catch (e) { /* storage unavailable */ }
     renderChrome();
     renderFeature();
     renderNew();
@@ -382,6 +383,6 @@
 
   var saved = null;
   try { saved = localStorage.getItem("siteLanguage"); } catch (e) { /* storage unavailable */ }
-  var browser = (navigator.language || "").toLowerCase();
-  setLanguage(saved || (browser.indexOf("ko") === 0 ? "ko" : "en"));
+  var preferred = window.RKLanguage ? RKLanguage.preferred() : (saved || (/^ko(?:-|$)/i.test(navigator.language || "") ? "ko" : "en"));
+  setLanguage(preferred);
 })();
