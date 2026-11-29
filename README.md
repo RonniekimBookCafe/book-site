@@ -1,3 +1,12 @@
+## 2026-11-29 · BOOK-008 v1.28.5 — localized mockups
+
+- Actual source baseline: `book-site-main_book-008_v1.28.3.zip`. Requested v1.28.4 was not available; any separate v1.28.4 changes are not included.
+- Source: `quad-01_mockup.zip`, images 9, 22, 29, 34, 37, 42. Same scene selection and placement on Korean and English pages.
+- 11 master WebP assets and two responsive derivatives per master (800 / 1600 / 2000 px), with lazy loading, locale-specific alt and captions, and links to the full-size asset.
+- 9: shared dual-edition mockup; supplied English cover applied. 22: localized print/phone cover. 29: English cover and exact PDF pages 107–108. 34: English cover and illustrative spine using confirmed metadata, not an official print-spine source. 37: English PDF pages 96–97, composited on the open book; original hands/background retained. 42: localized cover in desk scene.
+- Page mappings: `index.html` 22/42, `buy.html` 9/34, `sample.html` 29/37. Existing formal covers, technical illustrations, retailer links and prices, QR routes and downloads retained.
+- English interiors are actual rendered grayscale PDF pages from `QUAD_01_work_en_black_v9.0.6.19.pdf`, rather than AI-generated text. Mockups are promotional illustrations, not proof of physical printing.
+
 ## 2026-11-29 · BOOK-008 v1.28.3
 
 - English edition title, subtitle, cover, metadata, table of contents and edition status aligned with `QUAD_01_work_en_black_v9.0.6.19.pdf` (344 pages).

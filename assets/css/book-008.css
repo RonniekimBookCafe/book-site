@@ -119,3 +119,16 @@
     margin: 0 auto;
   }
 }
+
+/* BOOK-008 v1.28.5: localized promotional mockups, no changes to instructional figures. */
+.q01-mockup { max-width: 740px; margin: 20px auto 24px !important; width: 100%; }
+.q01-mockup > a.rk-zoom { display: block; overflow: hidden; border-radius: 12px; line-height: 0; }
+.q01-mockup img { display: block; width: 100%; height: auto; object-fit: contain; }
+.q01-mockup figcaption { text-align: center; font-size: 13px; line-height: 1.55; margin-top: 8px; }
+.q01-mockup-buy { max-width: 540px; }
+.intro-final .q01-mockup { max-width: 650px; margin-top: 0 !important; }
+@media (max-width: 700px) {
+  .q01-mockup { margin: 14px auto 18px !important; }
+  .q01-mockup > a.rk-zoom { border-radius: 8px; }
+  .q01-mockup-buy { max-width: 360px; }
+}

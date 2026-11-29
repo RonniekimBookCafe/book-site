@@ -1,3 +1,3 @@
-BOOK-008 site revision: v1.28.3
-Base: v1.28.2
-English edition cover, PDF-aligned text and purchase links. Mockup ZIP not supplied; mockup integration pending.
+BOOK-008 site revision: v1.28.5
+Actual base: v1.28.3 (requested v1.28.4 not supplied or available)
+Localized promotional mockups on KO/EN introduction, buy and sample pages.
