@@ -1,3 +1,11 @@
+## 2026-11-29 · BOOK-008 v1.28.3
+
+- English edition title, subtitle, cover, metadata, table of contents and edition status aligned with `QUAD_01_work_en_black_v9.0.6.19.pdf` (344 pages).
+- Approved English cover cropped to existing 420 × 622 and 1000 × 1480 assets; social previews updated.
+- Both purchase pages show six user-provided direct retailer URLs and list prices, grouped by language and format. Unconfirmed search-only links removed.
+- `quad-01_mockup.zip` was not available; no mockup assets added or translated. Existing paired Korean/English graphics and robot downloads retained.
+- No change to QR routes, exercise ZIP contents, or other book titles.
+
 
 ## 2026-11-23 · BOOK-008 v1.28.1 robot-model correction
 

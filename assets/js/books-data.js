@@ -205,7 +205,7 @@ window.booksData = [
     spotlight: {
       color: "#ff8a34",
       ko: { capability: "WALK", lead: "W 키 하나가 열두 관절의 한 걸음이 되기까지" },
-      en: { capability: "WALK", title: "Learning Quadruped Robot Structure and Gait Control through Physical AI", lead: "From one W key press to a twelve-joint step" }
+      en: { capability: "WALK", title: "Learning Quadruped Robotics: Structure and Gait Control with Physical AI", lead: "From one W key press to a twelve-joint step" }
     },
 
     ko: {
@@ -220,14 +220,14 @@ window.booksData = [
     },
 
     en: {
-      title: "Physical AI with RoboCo · QUAD-01",
-      description: "From one W key press to a twelve-joint step: walk a quadruped in RoboCo, then change joints, foot targets, IK, posture, and gait one layer at a time. Korean edition.",
-      cover: "./assets/images/books/book-008/cover-web-en.svg?v=1.28",
-      coverLarge: "./assets/images/books/book-008/cover-web-en.svg?v=1.28",
+      title: "Learning Quadruped Robotics: Structure and Gait Control with Physical AI",
+      description: "From one W key press to a twelve-joint step: walk a quadruped in RoboCo, then change joints, foot targets, IK, posture, and gait one layer at a time. English edition.",
+      cover: "./assets/images/books/book-008/cover-thumb-en.webp?v=1.28.3",
+      coverLarge: "./assets/images/books/book-008/cover-large-en.webp?v=1.28.3",
       link: "./en/books/book-008/",
       button: "View Book",
       badge: "New",
-      alt: "English-language website preview for the QUAD-01 B5 Korean edition, featuring a yellow-and-black quadruped"
+      alt: "Official English edition cover of QUAD-01, featuring a yellow-and-black quadruped"
     }
   },
   {

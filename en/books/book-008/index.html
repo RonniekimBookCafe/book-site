@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Learning Quadruped Robot Structure and Gait Control through Physical AI | QUAD-01 · Quadruped gait control</title>
-  <meta name="description" content="Walk a twelve-joint quadruped in RoboCo first, then change joints, foot targets, IK, body posture, and gait one layer at a time. QUAD-01 · WALK. Korean edition." />
+  <title>Learning Quadruped Robotics: Structure and Gait Control with Physical AI | QUAD-01 · Quadruped gait control</title>
+  <meta name="description" content="Walk a twelve-joint quadruped in RoboCo first, then change joints, foot targets, IK, body posture, and gait one layer at a time. QUAD-01 · WALK. English edition." />
   <link rel="canonical" href="https://ronniekimbooks.com/en/books/book-008/" />
   <link rel="alternate" hreflang="ko" href="https://ronniekimbooks.com/ko/books/book-008/" />
   <link rel="alternate" hreflang="en" href="https://ronniekimbooks.com/en/books/book-008/" />
@@ -16,26 +16,28 @@
   <meta property="og:type" content="book" />
   <meta property="og:site_name" content="Ronnie Kim Books" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Learning Quadruped Robot Structure and Gait Control through Physical AI | QUAD-01 · Quadruped gait control" />
+  <meta property="og:title" content="Learning Quadruped Robotics: Structure and Gait Control with Physical AI | QUAD-01 · Quadruped gait control" />
   <meta property="og:description" content="From one W key press to a twelve-joint step: walk first, look inside one layer at a time, change one value and compare." />
   <meta property="og:url" content="https://ronniekimbooks.com/en/books/book-008/" />
-  <meta property="og:image" content="https://ronniekimbooks.com/assets/images/books/book-008/og-web-en.webp?v=1.28" />
+  <meta property="og:image" content="https://ronniekimbooks.com/assets/images/books/book-008/og-en.webp?v=1.28.3" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Learning Quadruped Robot Structure and Gait Control through Physical AI | QUAD-01 · Quadruped gait control" />
+  <meta name="twitter:title" content="Learning Quadruped Robotics: Structure and Gait Control with Physical AI | QUAD-01 · Quadruped gait control" />
   <meta name="twitter:description" content="From one W key press to a twelve-joint step: walk first, look inside one layer at a time, change one value and compare." />
-  <meta name="twitter:image" content="https://ronniekimbooks.com/assets/images/books/book-008/og-web-en.webp?v=1.28" />
+  <meta name="twitter:image" content="https://ronniekimbooks.com/assets/images/books/book-008/og-en.webp?v=1.28.3" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Book",
-    "name": "Learning Quadruped Robot Structure and Gait Control through Physical AI",
-    "alternateName": "Change a four-legged robot's gait and posture in RoboCo and see how walking works",
+    "name": "Learning Quadruped Robotics: Structure and Gait Control with Physical AI",
+    "alternateName": "Hands-On Exercises in RoboCo: 12 Joints, Foot Coordinates, Inverse Kinematics, Posture, and Gait Control",
+    "datePublished": "2026-11-21",
+    "numberOfPages": 344,
     "author": {"@type": "Person", "name": "Ronnie Kim"},
-    "inLanguage": "ko",
+    "inLanguage": "en",
     "url": "https://ronniekimbooks.com/en/books/book-008/",
-    "image": "https://ronniekimbooks.com/assets/images/books/book-008/cover-web-en.svg?v=1.28",
-    "description": "A hands-on physical AI book: walk a twelve-joint quadruped in RoboCo first, then change joints, foot targets, IK, body posture, and gait one layer at a time. QUAD-01 · WALK. Korean edition.",
-    "isPartOf": {"@type": "BookSeries", "name": "Physical AI with RoboCo"},
+    "image": "https://ronniekimbooks.com/assets/images/books/book-008/cover-large-en.webp?v=1.28.3",
+    "description": "A hands-on physical AI book: walk a twelve-joint quadruped in RoboCo first, then change joints, foot targets, IK, body posture, and gait one layer at a time. QUAD-01 · WALK. English edition.",
+    "isPartOf": {"@type": "BookSeries", "name": "Physical AI · RoboCo Series"},
     "publisher": {"@type": "Organization", "name": "PUBPLE"},
     "about": ["Physical AI", "RoboCo", "Quadruped robot", "Inverse kinematics", "Gait control"]
   }
@@ -46,9 +48,9 @@
 <body>
 <header class="book-header">
   <div class="back"><a href="../../../en/books/">← All Books</a><a class="lang-link" href="../../../ko/books/book-008/" hreflang="ko" lang="ko">Korean</a></div>
-  <h1>Learning Quadruped Robot Structure and Gait Control through Physical AI</h1>
-  <p>Change a four-legged robot's gait and posture in RoboCo and see how walking works</p>
-  <div class="series-line"><span class="series-chip code" style="background:#FF8A34;color:#2b1300">QUAD-01</span><span class="series-chip">WALK</span><span class="series-chip">Physical AI with RoboCo</span></div>
+  <h1>Learning Quadruped Robotics: Structure and Gait Control with Physical AI</h1>
+  <p>Hands-On Exercises in RoboCo: 12 Joints, Foot Coordinates, Inverse Kinematics, Posture, and Gait Control</p>
+  <div class="series-line"><span class="series-chip code" style="background:#FF8A34;color:#2b1300">QUAD-01</span><span class="series-chip">WALK</span><span class="series-chip">Physical AI · RoboCo Series</span></div>
 </header>
 <div class="layout">
   <aside class="book-sidebar">
@@ -76,10 +78,10 @@
 
   <main class="content-card intro-page">
     <section class="intro-hero">
-      <img class="intro-cover" src="../../../assets/images/books/book-008/cover-web-en.svg?v=1.28" alt="English-language website preview of QUAD-01; the published print edition is in Korean." width="1000" height="1480" />
+      <img class="intro-cover" src="../../../assets/images/books/book-008/cover-large-en.webp?v=1.28.3" alt="Official English edition cover of QUAD-01." width="1000" height="1480" />
       <div>
-        <p class="intro-status"><span class="status-badge new">New</span> <span class="status-badge verified">Print · ebook (Korean edition)</span></p>
-        <p class="intro-kicker">Physical AI with RoboCo · QUAD-01 · WALK</p>
+        <p class="intro-status"><span class="status-badge new">New</span> <span class="status-badge verified">Print · ebook (English edition)</span></p>
+        <p class="intro-kicker">Physical AI · RoboCo Series · QUAD-01 · WALK</p>
         <h2 class="intro-title">From one W key press<br />to a twelve-joint step</h2>
         <p class="intro-lead">A yellow body on four black legs. While you hold <code>W</code>, the quadruped in RoboCo lifts its diagonal legs in turn and walks forward; let go, and it settles back onto all four feet. Press a number key and the same robot sits and waves, stretches, or holds a handstand.</p>
         <p class="intro-lead">The book has you walk the robot first, then trace that step back one layer at a time: the gait sets a foot target for each leg, IK turns each target into three joint angles, and twelve ServoMotors make the motion. You change one value, walk again under the same conditions, and when the robot falls, you narrow down which layer to check, in order.</p>
@@ -119,7 +121,7 @@
       <p>There is one robot: a quadruped with three joints per leg, twelve ServoMotors in all. It is set up as seven practice models: standing on the floor, hung on a viewing stand, or placed on a tilting test platform. There are eight start files in total (BALANCE needs one for the robot and one for the platform).</p>
       <div class="q01-models"><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/walk.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/walk-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-WALK model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH01 · 03 · 04 · 16 · 19~25</span><h3>WALK</h3><p>The walking model: hold a key to walk. Forward, back, turn in place, side-step, and auto modes 1–3</p><p class="rk-video-meta"><code>q01_walk_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-WALK.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/action.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/action-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-ACTION model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH02 · 05 · 18</span><h3>ACTION</h3><p>One number key, one performance: from a greeting and a stretch to a handstand and a tap dance</p><p class="rk-video-meta"><code>q01_action_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-ACTION.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/leg1.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/leg1-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-LEG1 model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH06~09</span><h3>LEG1</h3><p>Robot on a stand, one joint at a time. See the HX, HY and KN axes and their Ports on screen</p><p class="rk-video-meta"><code>q01_leg1_joint_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-LEG1.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/leg2.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/leg2-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-LEG2 model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH10~13</span><h3>LEG2</h3><p>Move a foot target in x·y·z and IK works out three joint angles; FK checks the result</p><p class="rk-video-meta"><code>q01_leg2_ik_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-LEG2.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/leg3.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/leg3-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-LEG3 model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH07 · 09 · 13 · 14 · 19 · 21</span><h3>LEG3</h3><p>All four legs together: reach, joint limits, lifting one leg, diagonal pairs, a three-leg stance</p><p class="rk-video-meta"><code>q01_leg3_combined_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-LEG3.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/body-pose.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/body-pose-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-ROLL_PITCH_YAW model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH15~18</span><h3>ROLL_PITCH_YAW</h3><p>Feet stay planted while the body shifts and tilts: x·y·z plus roll, pitch and yaw</p><p class="rk-video-meta"><code>q01_body_pose_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-ROLL_PITCH_YAW.zip" download>Download model ZIP</a></p></div></article><article class="q01-model"><a class="q01-shot" href="../../../assets/images/books/book-008/models/balance.webp" target="_blank" rel="noopener"><img src="../../../assets/images/books/book-008/models/balance-thumb.webp" alt="RoboCo play screen — the Book-QUAD-01-BALANCE model" width="800" height="450" loading="lazy" decoding="async" /></a><div class="q01-model-body"><span class="q01-ch">CH17 · 20 · 24 (optional)</span><h3>BALANCE</h3><p>Balance on a tilting test platform with an IMU and PID; two Microcontrollers, robot and platform</p><p class="rk-video-meta"><code>q01_balance_test_start.py</code> · <code>q01_balance_test_platform_start.py</code></p><p class="rk-video-meta"><a href="../../../ko/books/book-008/downloads/robots/Book-QUAD-01-BALANCE.zip" download>Download model ZIP</a></p></div></article></div>
       <p class="rk-video-meta">Screens are the author's own RoboCo runs. What to watch in each exercise, which value to change, and what to compare it with are covered in the matching chapter.</p>
-      <div class="intro-cta"><a class="primary" href="./buy.html">Start the eight exercises with the book</a><a class="secondary" href="./learn/" target="_blank" rel="noopener">Watch each model run<span class="new-tab-mark" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
+      <div class="intro-cta"><a class="primary" href="./buy.html">Explore the seven practice models with the book</a><a class="secondary" href="./learn/" target="_blank" rel="noopener">Watch each model run<span class="new-tab-mark" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     </section>
 
     <section class="intro-section">
@@ -182,7 +184,7 @@
       <ul class="intro-list">
         <li><strong>The same skeleton</strong>: three joints per leg, IK that turns a foot target into joint angles, two diagonal pairs of legs taking turns to hold the body, and an IMU reading body tilt. The ideas you change by hand in this book show up in any description of a real quadruped.</li>
         <li><strong>What real robots add</strong>: a motor and gearbox at every joint, control of force (torque) and not just angle, combining several sensors to estimate the body's state, choosing a gait from the terrain, and carrying a gait learned in simulation over to a real machine.</li>
-        <li><strong>What RoboCo gives you</strong>: falling doesn't break anything, and you can restart under the same conditions as often as you like. It is a good place to build the habit of changing one value and comparing results, over and over, at no cost.</li>
+        <li><strong>What RoboCo gives you</strong>: falling doesn't break anything, and you can restart under the same conditions as often as you like. It is a good place to build the habit of changing one value and comparing results, without risking physical robot hardware.</li>
       </ul>
       <h3>3. A look inside the practice code</h3>
       <p>The free ZIP <code>Book_Q01_Robot</code> contains eight start files and <code>Q01_Lib</code>, the author's teaching library (47 Python files). Its folders follow the same layers as the book.</p>
@@ -218,11 +220,11 @@
     <section class="intro-section">
       <h2>Book + practice files + video companion</h2>
       <div class="rk-card-grid">
-        <div class="rk-card is-strong"><span class="rk-card-label">BOOK</span><h3>The book</h3><p>Setup and first run; for all 25 chapters, the exercise order, what to watch, one-value experiments, comparison tables, and the order for finding a failure's cause; the final mission card; Appendices A–G (connections, key maps, IK limit sheet, experiment sheets, gait troubleshooting, terms and units).</p></div>
+        <div class="rk-card is-strong"><span class="rk-card-label">BOOK</span><h3>The book</h3><p>Setup and first run; for all 25 chapters, the exercise order, what to watch, one-value experiments, comparison tables, and the order for finding a failure's cause; the final mission card; Appendices A–G (execution and connections, six-volume series guide, 12-, 8-, 20-, and 36-session curricula, and instructor operations, assessment, and record forms).</p></div>
         <div class="rk-card"><span class="rk-card-label">DIGITAL PACKAGE</span><h3>Practice files</h3><p>The code ZIP <code>v3.5.5</code> with eight start files and <code>Q01_Lib</code>, plus the download of all seven robot models, all on the <a href="./downloads/">practice files page</a> with checksums.</p></div>
         <div class="rk-card"><span class="rk-card-label">WEB</span><h3>Video companion</h3><p>Motion a printed page can't show: runs of all seven practice models with what to watch, web-only challenges, versions, and errata.</p></div>
       </div>
-      <p class="rk-video-meta">The finalized edition contains Appendices A–G and uses code release v3.5.5. An older comparison graphic has been retired to avoid outdated guidance.</p>
+      <p class="rk-video-meta">The finalized edition contains Appendices A–G and uses code release v3.5.5. </p>
       <div class="intro-cta"><a class="primary" href="./buy.html">Buy the book</a><a class="secondary" href="./learn/" target="_blank" rel="noopener">Open the video companion<span class="new-tab-mark" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
     </section>
 
@@ -274,14 +276,17 @@
     <section class="intro-section">
       <h2>Book details</h2>
       <div class="rk-table-wrap"><table class="faq-table compact"><tbody>
-        <tr><th>Title</th><td>Learning Quadruped Robot Structure and Gait Control through Physical AI (Korean edition)</td></tr>
-        <tr><th>Subtitle</th><td>Change a four-legged robot's gait and posture in RoboCo and see how walking works</td></tr>
+        <tr><th>Title</th><td>Learning Quadruped Robotics: Structure and Gait Control with Physical AI</td></tr>
+        <tr><th>Subtitle</th><td>Hands-On Exercises in RoboCo: 12 Joints, Foot Coordinates, Inverse Kinematics, Posture, and Gait Control</td></tr>
         <tr><th>Publisher</th><td>PUBPLE</td></tr>
-        <tr><th>Series</th><td>Physical AI with RoboCo · QUAD-01 (WALK)</td></tr>
+        <tr><th>Series</th><td>Physical AI · RoboCo Series</td></tr>
+        <tr><th>Identifier</th><td>QUAD-01 · WALK</td></tr>
         <tr><th>Author</th><td>Ronnie Kim</td></tr>
-        <tr><th>Language</th><td>Korean (practice code also available with English comments)</td></tr>
+        <tr><th>Language</th><td>English (Korean edition also available)</td></tr>
         <tr><th>Platform</th><td>RoboCo (Steam) · seven downloadable robot models</td></tr>
         <tr><th>Technical basis</th><td><code>Book_Q01_Robot</code> release v3.5.5 · RoboCo Python API 0.3.1 docs</td></tr>
+        <tr><th>Publication date</th><td>November 21, 2026</td></tr>
+        <tr><th>Print interior</th><td>Black and white · 344 pages</td></tr>
         <tr><th>Format</th><td>Print · ebook. <a href="./buy.html">Where to buy</a></td></tr>
       </tbody></table></div>
     </section>
@@ -301,7 +306,7 @@
   <p>RoboCo and related names are trademarks of their respective owners. This book and its practice files are not official RoboCo materials.</p>
   <p>© Ronnie Kim Books. All rights reserved.</p>
 </footer>
-<script src="../../../assets/js/media/book-008.js?v=1.28"></script>
+<script src="../../../assets/js/media/book-008.js?v=1.28.3"></script>
 <script src="../../../assets/js/book-media.js?v=1.28" data-book="book-008" data-root="../../../"></script>
 </body>
 </html>

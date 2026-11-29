@@ -121,7 +121,7 @@ window.downloadsData = {
       status: "available",
       version: "v3.5.5",
       ko: { name: "피지컬 AI로 배우는 4족 로봇 구조와 보행 제어", robot: "12관절 4족 로봇 · 실습 모델 7종" },
-      en: { name: "Learning Quadruped Robot Structure and Gait Control through Physical AI", robot: "Twelve-joint quadruped · 7 practice models" },
+      en: { name: "Learning Quadruped Robotics: Structure and Gait Control with Physical AI", robot: "Twelve-joint quadruped · 7 practice models" },
       files: {
         robot: {
           href: "ko/books/book-008/downloads/Robots_v3.5.5.zip",

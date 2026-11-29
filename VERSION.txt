@@ -1,3 +1,3 @@
-BOOK-008 site revision: v1.28.2
-Base: v1.28.1
-Language routing and BOOK-008 EN copy corrections.
+BOOK-008 site revision: v1.28.3
+Base: v1.28.2
+English edition cover, PDF-aligned text and purchase links. Mockup ZIP not supplied; mockup integration pending.

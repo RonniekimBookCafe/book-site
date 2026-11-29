@@ -90,7 +90,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 ACTION · CH02 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model ACTION · Companion clip for CH02. Figure labels and pages may differ in the final print edition."
+      "en": "Model ACTION · Companion clip for CH02. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -103,7 +103,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 WALK · CH03 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model WALK · Companion clip for CH03. Figure labels and pages may differ in the final print edition."
+      "en": "Model WALK · Companion clip for CH03. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -116,7 +116,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH06 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH06. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH06. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -129,7 +129,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH06 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH06. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH06. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -142,7 +142,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH06 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH06. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH06. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -155,7 +155,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH07 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH07. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH07. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -168,7 +168,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH08 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH08. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH08. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -181,7 +181,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH08 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH08. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH08. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -194,7 +194,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 · CH08 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 · Companion clip for CH08. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 · Companion clip for CH08. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -207,7 +207,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG1 / LEG2 / WALK · CH09 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG1 / LEG2 / WALK · Companion clip for CH09. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG1 / LEG2 / WALK · Companion clip for CH09. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -220,7 +220,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG2 · CH10 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG2 · Companion clip for CH10. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG2 · Companion clip for CH10. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -233,7 +233,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG2 · CH11 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG2 · Companion clip for CH11. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG2 · Companion clip for CH11. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -246,7 +246,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG2 · CH12 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG2 · Companion clip for CH12. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG2 · Companion clip for CH12. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -259,7 +259,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG2 / LEG3 · CH13 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG2 / LEG3 · Companion clip for CH13. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG2 / LEG3 · Companion clip for CH13. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -272,7 +272,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 LEG3 · CH14 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model LEG3 · Companion clip for CH14. Figure labels and pages may differ in the final print edition."
+      "en": "Model LEG3 · Companion clip for CH14. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   },
   {
@@ -285,7 +285,7 @@ window.RK_MEDIA["book-008"] = {
     },
     "note": {
       "ko": "실습 모델 ROLL_PITCH_YAW · CH15 연계 영상. 그림 번호와 쪽수는 확정 인쇄본에서 다시 확인하세요.",
-      "en": "Model ROLL_PITCH_YAW · Companion clip for CH15. Figure labels and pages may differ in the final print edition."
+      "en": "Model ROLL_PITCH_YAW · Companion clip for CH15. Video ID is a permanent web identifier; the printed figure label may differ."
     }
   }
 ],
